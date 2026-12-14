@@ -68,9 +68,9 @@ ninja.data = [{
           description: "LangGraph agent for reconciling OCR and ASR transcripts",
           section: "Projects",handler: () => {
               window.location.href = "/projects/20_project.html";
-            },},{id: "projects-blend-mode-compendium",
-          title: 'Blend Mode Compendium',
-          description: "Python implementation of 2 layer blend modes",
+            },},{id: "projects-",
+          title: '',
+          description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/21_project.html";
             },},{id: "projects-cryoet-object-identification",

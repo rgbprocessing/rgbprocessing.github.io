@@ -1,9 +1,8 @@
 ---
 layout: page
-title: Blend Mode Compendium
-description: Python implementation of 2 layer blend modes
-img: assets/img/blendmode.png
-redirect: https://github.com/rgbprocessing/Blend-Mode-Compendium/tree/main
+title: Manoomin Vision
+description: Culturally Significant Wild Rice Phenology Detection in a Changing Landscape
+redirect: [https://github.com/rgbprocessing/Blend-Mode-Compendium/tree/main](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093484)
 importance: 1
-category: tools
+category: presentations
 ---

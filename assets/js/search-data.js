@@ -68,9 +68,9 @@ ninja.data = [{
           description: "LangGraph agent for reconciling OCR and ASR transcripts",
           section: "Projects",handler: () => {
               window.location.href = "/projects/20_project.html";
-            },},{id: "projects-",
-          title: '',
-          description: "",
+            },},{id: "projects-manoomin-vision",
+          title: 'Manoomin Vision',
+          description: "Culturally Significant Wild Rice Phenology Detection in a Changing Landscape",
           section: "Projects",handler: () => {
               window.location.href = "/projects/21_project.html";
             },},{id: "projects-cryoet-object-identification",
